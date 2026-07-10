@@ -1,0 +1,28 @@
+node_modules/
+.DS_Store
+dist/
+build/
+.env
+.env.local
+*.log
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.next/
+coverage/
+
+# Dependencies
+vendor/
+
+# User uploads (keep directory structures)
+uploads/resumes/*
+!uploads/resumes/.gitkeep
+uploads/company_logos/*
+!uploads/company_logos/.gitkeep
+
+# Temporary/Backup/Scratch Files
+*.zip
+scratch_*.php
+HIRELOCK-FRONT-PAGE*.json
+hr/publish_status_*.json
